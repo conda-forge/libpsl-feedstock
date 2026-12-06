@@ -41,7 +41,7 @@ outputs:
         - ${{ stdlib("c") }}
         - ${{ compiler('cxx') }}
         - ninja
-        - pkg-config
+        - pkgconf
         - meson
       host:
         - if: not (win and arm64)
@@ -75,7 +75,7 @@ outputs:
         - ${{ stdlib("c") }}
         - ${{ compiler('cxx') }}
         - ninja
-        - pkg-config
+        - pkgconf
         - meson
       run:
         - ${{ pin_subpackage('libpsl', exact=True) }}
