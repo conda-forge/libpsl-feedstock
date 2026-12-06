@@ -1,6 +1,6 @@
 context:
   version: "0.23.1"
-  build_number: 2
+  build_number: 4
 
 recipe:
   name: libpsl-packages
@@ -41,7 +41,7 @@ outputs:
         - ${{ stdlib("c") }}
         - ${{ compiler('cxx') }}
         - ninja
-        - pkg-config
+        - pkgconf
         - meson
       host:
         - if: not (win and arm64)
@@ -75,7 +75,7 @@ outputs:
         - ${{ stdlib("c") }}
         - ${{ compiler('cxx') }}
         - ninja
-        - pkg-config
+        - pkgconf
         - meson
       run:
         - ${{ pin_subpackage('libpsl', exact=True) }}
